@@ -1,14 +1,19 @@
 # SubShelf
 
-More channels. Less clutter.
+**More channels. Less clutter.**
 
-Public product and privacy information for the SubShelf browser extension.
+Don’t let a flood of uploads from one channel bury the rest. SubShelf brings the latest video from each subscription into view.
 
-- Homepage: https://bool100e.github.io/SubShelf/
-- Privacy policy: https://bool100e.github.io/SubShelf/privacy.html
-- Support: https://github.com/bool100e/SubShelf/issues
+## Download and install
 
-The homepage currently states that the Chrome Web Store release is in preparation.
-The extension is independent and is not affiliated with YouTube or Google.
+[Download the latest extension ZIP](https://github.com/bool100e/SubShelf/releases/latest) · [Installation and manual updates](INSTALL.md)
 
-This repository contains static site assets only, with no build step, analytics, or secrets.
+Download the named **SubShelf** ZIP asset, extract it, then use **Load unpacked** in desktop Chrome with Developer mode enabled. This is a manual installation with manual updates, not a Chrome Web Store release. Keep the extracted folder in a permanent location.
+
+- [Homepage](https://bool100e.github.io/SubShelf/)
+- [Privacy policy](https://bool100e.github.io/SubShelf/privacy.html)
+- [Support](https://github.com/bool100e/SubShelf/issues)
+
+The current integration uses YouTube page data, XML feeds, and internal account commands; official YouTube Data API migration is pending. GitHub hosting does not resolve YouTube terms risks or imply platform approval. SubShelf is independent and is not affiliated with YouTube or Google.
+
+This repository contains the static website and installation documentation. Installable extension files are attached to Releases; GitHub’s generated Source code archives are not installable extension packages. No software license is granted by this README.
