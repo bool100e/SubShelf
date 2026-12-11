@@ -1,6 +1,6 @@
 # Install SubShelf for YouTube in Chrome
 
-SubShelf is an independent browser extension for YouTube. Organize your YouTube subscriptions with one latest upload per channel.
+SubShelf is an independent Chrome extension for YouTube. Organize your YouTube subscriptions with one latest upload per channel.
 
 SubShelf is distributed as a ZIP through GitHub Releases. It is not a Chrome Web Store installation and does not update automatically.
 
