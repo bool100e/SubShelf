@@ -1,6 +1,8 @@
 # SubShelf for YouTube
 
-![SubShelf logo](icon.png)
+<img src="icon.png" alt="SubShelf logo" width="72" height="72">
+
+![SubShelf — More channels. Less clutter. Cut through the upload flood.](images/subshelf-promo.png)
 
 **A browser extension for YouTube.**
 
