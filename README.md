@@ -1,4 +1,10 @@
-# SubShelf
+# SubShelf for YouTube
+
+![SubShelf logo](icon.png)
+
+**A browser extension for YouTube.**
+
+Organize your YouTube subscriptions. One latest upload per channel.
 
 **More channels. Less clutter.**
 
@@ -14,6 +20,6 @@ Download the named **SubShelf** ZIP asset, extract it, then use **Load unpacked*
 - [Privacy policy](https://bool100e.github.io/SubShelf/privacy.html)
 - [Support](https://github.com/bool100e/SubShelf/issues)
 
-The current integration uses YouTube page data, XML feeds, and internal account commands; official YouTube Data API migration is pending. GitHub hosting does not resolve YouTube terms risks or imply platform approval. SubShelf is independent and is not affiliated with YouTube or Google.
+The current integration uses YouTube page data, XML feeds, and internal account commands; official YouTube Data API migration is pending. GitHub hosting does not resolve YouTube terms risks or imply platform approval. SubShelf is an independent browser extension for YouTube. Not affiliated with or endorsed by YouTube or Google.
 
 This repository contains the static website and installation documentation. Installable extension files are attached to Releases; GitHub’s generated Source code archives are not installable extension packages. No software license is granted by this README.
