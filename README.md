@@ -5,7 +5,7 @@
 <p>
 <a href="https://www.google.com/chrome/"><img src="images/chrome-logo.webp" alt="Google Chrome" width="40" height="40"></a>
 &nbsp;&nbsp; Chrome &nbsp; / &nbsp;
-<a href="https://www.youtube.com/feed/subscriptions"><img src="images/youtube-logo.png" alt="YouTube" width="120"></a>
+<a href="https://www.youtube.com/feed/subscriptions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bool100e/SubShelf/main/images/youtube-logo-dark.png"><img src="images/youtube-logo.png" alt="YouTube" width="120"></picture></a>
 </p>
 
 [![SubShelf homepage with Chrome and YouTube logos and the new color theme](images/github-brand-hero.png)](https://bool100e.github.io/SubShelf/)
