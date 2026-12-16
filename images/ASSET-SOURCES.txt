@@ -3,3 +3,7 @@ Official package: https://www.gstatic.com/marketing-cms/52/7d/637fef5a4788a97747
 File: YouTube_Logo/Digital/01 Full Color/yt_logo_fullcolor_almostblack_digital.png
 Copied unchanged. YouTube trademark belongs to Google LLC.
 Screenshots: actual SubShelf 1.20.0 panel rendered locally with fictional sample data. Captured through browser UI. Not a live YouTube account.
+
+Chrome icon: Google Brand Resource Center, products and services.
+https://www.gstatic.com/marketing-cms/assets/images/08/61/af8d3e574429a39281655ba1e806/chrome.webp=s160-fcrop64=1,00000000ffffffff-rw
+Copied unchanged.
