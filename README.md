@@ -1,43 +1,47 @@
-# SubShelf for YouTube
-
-<img src="icon.png" alt="SubShelf logo" width="72" height="72">
-
-![SubShelf — More channels. Less clutter. Cut through the upload flood.](images/subshelf-promo.png)
+# SubShelf
 
 **A Chrome extension for YouTube.**
 
-Organize your YouTube subscriptions. One latest upload per channel.
-
-**More channels. Less clutter.**
-
-Don’t let a flood of uploads from one channel bury the rest. SubShelf brings the latest video from each subscription into view.
-
-## Download and install
-
-[Download the latest extension ZIP](https://github.com/bool100e/SubShelf/releases/latest) · [Installation and manual updates](INSTALL.md)
-
-Download the named **SubShelf** ZIP asset, extract it, then use **Load unpacked** in desktop Chrome with Developer mode enabled. This is a manual installation with manual updates, not a Chrome Web Store release. Keep the extracted folder in a permanent location.
-
-- [Homepage](https://bool100e.github.io/SubShelf/)
-- [Privacy policy](https://bool100e.github.io/SubShelf/privacy.html)
-- [Support](https://github.com/bool100e/SubShelf/issues)
-
-The current integration uses YouTube page data, XML feeds, and internal account commands; official YouTube Data API migration is pending. GitHub hosting does not resolve YouTube terms risks or imply platform approval. SubShelf is an independent Chrome extension for YouTube. Not affiliated with or endorsed by YouTube or Google.
-
-This repository contains the static website and installation documentation. Installable extension files are attached to Releases; GitHub’s generated Source code archives are not installable extension packages. No software license is granted by this README.
-
-## English interface previews
-
-Screenshots show the actual English panel rendered with fictional sample channels and videos, not a live YouTube account.
-
-![Latest per channel — sample data](images/screenshot-feed-en.png)
-
-![Your queue — sample data](images/screenshot-queue-en.png)
-
-## Open YouTube
-
-Install this Chrome extension, then [open your YouTube subscriptions](https://www.youtube.com/feed/subscriptions).
-
+<p>
+<a href="https://www.google.com/chrome/"><img src="images/chrome-logo.webp" alt="Google Chrome" width="40" height="40"></a>
+&nbsp;&nbsp; Chrome &nbsp; / &nbsp;
 <a href="https://www.youtube.com/feed/subscriptions"><img src="images/youtube-logo.png" alt="YouTube" width="120"></a>
+</p>
 
-YouTube logo reproduced unchanged from the [official brand resources](https://brand.youtube/youtube-logo/). YouTube is a trademark of Google LLC. No affiliation or endorsement is implied.
+[![SubShelf homepage with Chrome and YouTube logos and the new color theme](images/github-brand-hero.png)](https://bool100e.github.io/SubShelf/)
+
+## More channels. Less clutter.
+
+Don’t let one channel’s upload flood bury the rest. See one latest video from each subscription, browse by channel, and build your own queue.
+
+**[Download ZIP for Chrome](https://github.com/bool100e/SubShelf/releases/latest)** · [How to install](INSTALL.md) · [Homepage](https://bool100e.github.io/SubShelf/)
+
+## Install in desktop Chrome
+
+1. Download the named **SubShelf** ZIP asset from Releases and extract it into a permanent folder.
+2. Open `chrome://extensions`, enable **Developer mode**, then choose **Load unpacked** and the folder containing `manifest.json`.
+3. Refresh [YouTube Subscriptions](https://www.youtube.com/feed/subscriptions) and sign in to load your channels.
+
+Updates are manual. Back up supported settings and playback history, replace files in the same installation folder, reload the extension, then refresh YouTube. Do not remove the extension to update it; removal can erase local data.
+
+This repository contains the static website and documentation. GitHub’s generated **Source code** archives are not installable extension packages. Installable files are attached to Releases. No software license is granted by this README.
+
+## Inside the extension
+
+- **Latest, channel by channel:** find uploads that get buried beneath frequent posters.
+- **Your viewing, your order:** select videos, arrange a queue, and save a private YouTube playlist.
+- **Keep your place:** playback positions and watched status stay in this browser.
+
+The following screenshots show the actual English panel rendered with fictional sample channels and videos, not a live YouTube account.
+
+![Latest per channel with sample data](images/screenshot-feed-en.png)
+
+![Your queue with sample data](images/screenshot-queue-en.png)
+
+## Integration and independence
+
+This version uses YouTube page data, XML feeds, and internal account commands. Official YouTube Data API migration is pending. YouTube changes and rate limits can affect features. GitHub distribution does not resolve YouTube terms risks or imply platform approval.
+
+SubShelf is an independent Chrome extension for YouTube. Not affiliated with or endorsed by Google, Chrome, or YouTube. Platform logos are unmodified official assets used to identify compatibility. [Asset sources](images/ASSET-SOURCES.txt).
+
+[Privacy policy](https://bool100e.github.io/SubShelf/privacy.html) · [Support](https://github.com/bool100e/SubShelf/issues)
